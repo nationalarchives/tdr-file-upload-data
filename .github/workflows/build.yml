@@ -11,7 +11,7 @@ jobs:
     permissions:
       contents: write
       id-token: write
-    uses: nationalarchives/tdr-github-actions/.github/workflows/lambda_build.yml@5a96b84cf82bce1371168cc31cb89f88cad86763 # v0.0.53
+    uses: nationalarchives/tdr-github-actions/.github/workflows/lambda_build.yml@f309d6765bda2d6320c581fb66563685daf65645 # v0.0.57
     with:
       repo-name: tdr-file-upload-data
       lambda-name: file-upload-data
